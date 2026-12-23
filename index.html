@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Proyecto interactivo del Grupo 1: Red doméstica, topología, direccionamiento IP, equipos y seguridad.">
+  <title>GRUPO 1 — Red doméstica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-mark">G1</span><span>Grupo</span>1</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="#proyecto">Proyecto</a><a href="#topologia">Topología</a><a href="#direccionamiento">IP</a>
+      <a href="#equipos">Equipos</a><a href="#wifi">Wi-Fi</a><a href="#tipos">Tipos de red</a><a href="#seguridad">Seguridad</a>
+    </nav>
+    <span class="status"><i></i> SISTEMA ACTIVO</span>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> PROYECTO INTEGRADOR I · GRUPO 1</div>
+        <h1>RED<br><span class="gradient-text">DOMÉSTICA</span></h1>
+        <p class="hero-lead">Una experiencia interactiva para explorar cómo se conectan, comunican y protegen los dispositivos de una vivienda.</p>
+        <div class="team-list-box" style="margin: 12px 0 16px;">
+          <strong>Integrantes del grupo:</strong>
+          <ul style="margin: 6px 0 0 18px; line-height: 1.5;">
+            <li>María Miranda</li>
+            <li>Fernando Cabrera</li>
+            <li>Obet Acevedo Azaña</li>
+            <li>Ruby Veliz</li>
+            <li>Yader Rodríguez</li>
+            <li>Luis Astoquillca</li>
+          </ul>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#proyecto">EXPLORAR PROYECTO <span>↘</span></a>
+          <a class="btn btn-ghost" href="#topologia">VER TOPOLOGÍA</a>
+        </div>
+        <div class="hero-meta"><span>▣ LAN / WLAN</span><span>▣ IPv4</span><span>▣ WI-FI 2.4 / 5 GHz</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="core-router"><div class="router-antennas"><i></i><i></i></div><div class="router-light"></div><strong>ROUTER</strong><small>192.168.1.1</small></div>
+        <div class="orbit-node node-pc">▣<small>PC</small></div>
+        <div class="orbit-node node-phone">▯<small>MÓVIL</small></div>
+        <div class="orbit-node node-printer">▤<small>PRINTER</small></div>
+        <div class="orbit-node node-tablet">▱<small>TABLET</small></div>
+        <div class="connection-lines"></div>
+        <div class="visual-label">HOME NETWORK <span>● ONLINE</span></div>
+      </div>
+    </section>
+
+    <section class="stats-grid section compact">
+      <article class="stat-card"><span class="stat-icon cyan">⌘</span><strong>07</strong><span>DISPOSITIVOS FINALES</span></article>
+      <article class="stat-card"><span class="stat-icon purple">◎</span><strong>01</strong><span>ROUTER CENTRAL</span></article>
+      <article class="stat-card"><span class="stat-icon green">⌁</span><strong>/24</strong><span>MÁSCARA DE RED</span></article>
+      <article class="stat-card"><span class="stat-icon cyan">◉</span><strong>02</strong><span>BANDAS WI-FI</span></article>
+    </section>
+
+    <section class="section content-section" id="proyecto">
+      <div class="section-heading"><span class="section-index">01 / CONTEXTO</span><h2>EL <span class="gradient-text">PROYECTO</span></h2><p>Comprende el escenario y la solución propuesta por el equipo.</p></div>
+      <div class="two-column">
+        <article class="panel problem-panel">
+          <div class="panel-top"><span class="tag">CASO 01</span><span class="corner-mark">↗</span></div>
+          <h3>Situación problemática</h3>
+          <p>Una familia necesita compartir Internet y conectar todos sus dispositivos a una misma red doméstica.</p>
+          <div class="device-counts">
+            <div><b>02</b><span>Computadoras</span></div><div><b>03</b><span>Celulares</span></div>
+            <div><b>01</b><span>Smart TV*</span></div><div><b>01</b><span>Impresora Wi-Fi</span></div>
+          </div>
+          <p class="note">*Durante el desarrollo del trabajo, el Smart TV fue reemplazado por una tablet en el esquema de conexión.</p>
+        </article>
+        <article class="panel solution-panel">
+          <span class="tag tag-green">SOLUCIÓN PROPUESTA</span>
+          <h3>Una red LAN con Wi-Fi</h3>
+          <p>Se propone una red local doméstica con topología en estrella. El router funciona como equipo central y distribuye la conexión mediante Ethernet y Wi-Fi.</p>
+          <ul class="check-list"><li>Router inalámbrico de doble banda.</li><li>Conexión Ethernet para las dos computadoras.</li><li>Wi-Fi para celulares, tablet e impresora.</li><li>Direccionamiento IPv4 privado 192.168.1.0/24.</li></ul>
+        </article>
+      </div>
+      <div class="team-strip"><div><span class="eyebrow">EQUIPO DE TRABAJO</span><h3>GRUPO 1 <span class="cyan">/ SISE</span></h3></div><div class="team-members"><span>Fernando Cabrera</span><span>Obet Acevedo Azaña</span><span>María Miranda</span><span>Ruby Veliz</span><span>Yader Rodríguez</span><span>Luis Astoquillca</span></div></div>
+    </section>
+
+    <section class="section content-section" id="topologia">
+      <div class="section-heading"><span class="section-index">02 / ARQUITECTURA</span><h2>TOPOLOGÍA EN <span class="gradient-text">ESTRELLA</span></h2><p>Selecciona un dispositivo del esquema para consultar su función y tipo de conexión.</p></div>
+      <div class="topology-layout">
+        <div class="panel topology-panel">
+          <div class="diagram-head"><span>NETWORK MAP / HOME 01</span><span class="live-dot">● LIVE CONNECTIONS</span></div>
+          <svg class="network-svg" viewBox="0 0 760 470" role="img" aria-label="Diagrama de topología en estrella con router central y dispositivos conectados">
+            <defs><filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+            <g class="links">
+              <path d="M380 235 L150 90 M380 235 L150 235 M380 235 L150 380 M380 235 L610 90 M380 235 L610 235 M380 235 L610 380" />
+              <path class="wireless" d="M380 235 L265 55 M380 235 L495 55 M380 235 L495 415 M380 235 L265 415"/>
+            </g>
+            <g class="device-node" data-device="pc1" tabindex="0" role="button"><rect x="92" y="48" width="116" height="78" rx="12"/><text x="150" y="82" class="node-icon">▣</text><text x="150" y="105" class="node-label">PC 01</text></g>
+            <g class="device-node" data-device="pc2" tabindex="0" role="button"><rect x="92" y="196" width="116" height="78" rx="12"/><text x="150" y="230" class="node-icon">▣</text><text x="150" y="253" class="node-label">PC 02</text></g>
+            <g class="device-node" data-device="tablet" tabindex="0" role="button"><rect x="92" y="342" width="116" height="78" rx="12"/><text x="150" y="376" class="node-icon">▱</text><text x="150" y="399" class="node-label">TABLET</text></g>
+            <g class="device-node" data-device="printer" tabindex="0" role="button"><rect x="552" y="48" width="116" height="78" rx="12"/><text x="610" y="82" class="node-icon">▤</text><text x="610" y="105" class="node-label">PRINTER</text></g>
+            <g class="device-node" data-device="phone1" tabindex="0" role="button"><rect x="552" y="196" width="116" height="78" rx="12"/><text x="610" y="230" class="node-icon">▯</text><text x="610" y="253" class="node-label">CELULAR 01</text></g>
+            <g class="device-node" data-device="phone2" tabindex="0" role="button"><rect x="552" y="342" width="116" height="78" rx="12"/><text x="610" y="376" class="node-icon">▯</text><text x="610" y="399" class="node-label">CELULARES 02 Y 03</text></g>
+            <g class="device-node router-node" data-device="router" tabindex="0" role="button"><circle cx="380" cy="235" r="76"/><circle cx="380" cy="235" r="62" class="router-inner"/><text x="380" y="228" class="router-symbol">⌁</text><text x="380" y="254" class="router-text">ROUTER</text><text x="380" y="274" class="router-ip">192.168.1.1</text></g>
+            <text x="380" y="22" text-anchor="middle" class="diagram-caption">CONEXIONES DE RED · TOPOLOGÍA EN ESTRELLA</text>
+          </svg>
+          <div class="diagram-legend"><span><i class="legend-line"></i> Ethernet / cable</span><span><i class="legend-line dashed"></i> Wi-Fi / inalámbrico</span><span><i class="legend-dot"></i> Equipo central</span></div>
+        </div>
+        <aside class="panel device-info" id="deviceInfo"><span class="tag">DEVICE INSPECTOR</span><div class="info-icon" id="infoIcon">⌁</div><h3 id="infoTitle">Router inalámbrico</h3><p id="infoText">Es el equipo central que distribuye Internet y administra la red doméstica.</p><div class="info-row"><span>CONEXIÓN</span><b id="infoConnection">Ethernet + Wi-Fi</b></div><div class="info-row"><span>IP</span><b id="infoIp">192.168.1.1</b></div><div class="info-row"><span>ESTADO</span><b class="green-text">● CONECTADO</b></div><p class="info-hint">Selecciona otro nodo del mapa para inspeccionarlo.</p></aside>
+      </div>
+      <div class="insight-bar"><span class="insight-symbol">✳</span><p><b>¿Por qué estrella?</b> Facilita la instalación, administración, ampliación y detección de fallas. Si el router central deja de funcionar, los dispositivos pueden perder la comunicación.</p></div>
+    </section>
+
+    <section class="section content-section" id="direccionamiento">
+      <div class="section-heading"><span class="section-index">03 / CONFIGURACIÓN</span><h2>DIRECCIONAMIENTO <span class="gradient-text">IP</span></h2><p>Plan de direccionamiento IPv4 propuesto en el documento del grupo.</p></div>
+      <div class="ip-overview">
+        <div class="panel ip-main"><span class="tag">RED LOCAL / LAN</span><strong>192.168.1.0<span>/24</span></strong><p>Rango privado · Máscara 255.255.255.0</p></div>
+        <div class="panel ip-mini"><span>PUERTA DE ENLACE</span><b>192.168.1.1</b></div>
+        <div class="panel ip-mini"><span>DNS</span><b>8.8.8.8</b></div>
+        <div class="panel ip-mini"><span>DHCP</span><b class="green-text">ACTIVADO</b></div>
+      </div>
+      <div class="panel table-panel">
+        <div class="table-title"><div><span class="tag">IP ALLOCATION</span><h3>Dispositivos de la red</h3></div><span class="table-count">07 REGISTROS</span></div>
+        <div class="table-wrap"><table><thead><tr><th>DISPOSITIVO</th><th>DIRECCIÓN IP</th><th>ASIGNACIÓN</th><th>CONEXIÓN</th></tr></thead><tbody>
+          <tr><td><span class="table-device">⌁ Router</span></td><td class="ip-value">192.168.1.1</td><td><span class="status-pill static">ESTÁTICA</span></td><td>Central</td></tr>
+          <tr><td><span class="table-device">▣ Computadora 1</span></td><td class="ip-value">192.168.1.10</td><td><span class="status-pill static">ESTÁTICA</span></td><td>Ethernet</td></tr>
+          <tr><td><span class="table-device">▣ Computadora 2</span></td><td class="ip-value">192.168.1.11</td><td><span class="status-pill static">ESTÁTICA</span></td><td>Ethernet</td></tr>
+          <tr><td><span class="table-device">▱ Tablet</span></td><td class="ip-value">Automática</td><td><span class="status-pill dhcp">DHCP</span></td><td>Wi-Fi</td></tr>
+          <tr><td><span class="table-device">▤ Impresora</span></td><td class="ip-value">Automática</td><td><span class="status-pill dhcp">DHCP</span></td><td>Wi-Fi</td></tr>
+          <tr><td><span class="table-device">▯ Celular 1</span></td><td class="ip-value">Automática</td><td><span class="status-pill dhcp">DHCP</span></td><td>Wi-Fi</td></tr>
+          <tr><td><span class="table-device">▯ Celulares 2 y 3</span></td><td class="ip-value">Automática</td><td><span class="status-pill dhcp">DHCP</span></td><td>Wi-Fi</td></tr>
+        </tbody></table></div>
+        <p class="note">El documento indica DHCP automático para los dispositivos inalámbricos y direcciones estáticas para las dos computadoras y el router. El rango DHCP configurado en el ejemplo es 192.168.1.100–149.</p>
+      </div>
+      <div class="dhcp-panel panel"><div><span class="tag">PROTOCOLO</span><h3>¿Cómo trabaja DHCP?</h3><p>Asigna automáticamente parámetros de red para evitar configuraciones manuales y reducir errores.</p></div><div class="dhcp-steps"><div><b>01</b><span>El dispositivo solicita una IP.</span></div><i>→</i><div><b>02</b><span>El servidor DHCP ofrece una IP disponible.</span></div><i>→</i><div><b>03</b><span>Entrega IP, máscara, gateway y DNS.</span></div></div></div>
+    </section>
+
+    <section class="section content-section" id="equipos">
+      <div class="section-heading"><span class="section-index">04 / HARDWARE</span><h2>EQUIPOS DE <span class="gradient-text">RED</span></h2><p>Elementos que permiten recibir, distribuir y transportar la conexión.</p></div>
+      <div class="equipment-grid">
+        <article class="equipment-card"><div class="equipment-icon cyan-bg">▣</div><span class="tag">01 / ENLACE WAN</span><h3>Módem / ONT</h3><p>Recibe la señal del proveedor de Internet y actúa como enlace entre la red externa (WAN) y la red local (LAN).</p><small>Fibra óptica: ONT · Cable o línea: módem</small></article>
+        <article class="equipment-card"><div class="equipment-icon purple-bg">⌁</div><span class="tag">02 / DISTRIBUCIÓN</span><h3>Router Wi-Fi</h3><p>Distribuye Internet, administra la red y permite conectar dispositivos por Ethernet y Wi-Fi.</p><small>Equipo central de la topología</small></article>
+        <article class="equipment-card"><div class="equipment-icon green-bg">▤</div><span class="tag">03 / INTERCONEXIÓN</span><h3>Switch</h3><p>Conecta varios equipos dentro de una LAN por cable y reenvía datos al puerto de destino mediante direcciones MAC.</p><small>Dispositivo de capa 2</small></article>
+        <article class="equipment-card"><div class="equipment-icon cyan-bg">◉</div><span class="tag">04 / COBERTURA</span><h3>Access Point</h3><p>Extiende la cobertura Wi-Fi al conectarse por cable al router o switch principal.</p><small>Útil en habitaciones alejadas o varios niveles</small></article>
+        <article class="equipment-card"><div class="equipment-icon purple-bg">⌁</div><span class="tag">05 / CABLEADO</span><h3>Ethernet RJ45</h3><p>Cable de par trenzado, como Cat5e o Cat6. Ofrece estabilidad, baja latencia y menor interferencia que Wi-Fi.</p><small>Recomendado para PCs fijas</small></article>
+        <article class="equipment-card"><div class="equipment-icon green-bg">▱</div><span class="tag">06 / DISPOSITIVOS</span><h3>Equipos finales</h3><p>Computadoras, celulares, tablets e impresoras que utilizan los recursos y servicios de la red.</p><small>Conexión por cable o inalámbrica</small></article>
+      </div>
+    </section>
+
+    <section class="section content-section" id="wifi">
+      <div class="section-heading"><span class="section-index">05 / CONECTIVIDAD</span><h2>TECNOLOGÍA <span class="gradient-text">WI-FI</span></h2><p>Compara las dos bandas inalámbricas y descubre cuándo conviene utilizar cada una.</p></div>
+      <div class="wifi-switch" role="tablist"><button class="wifi-tab active" data-band="24" role="tab">2.4 GHz</button><button class="wifi-tab" data-band="5" role="tab">5 GHz</button></div>
+      <div class="wifi-feature panel">
+        <div class="wifi-visual"><div class="wifi-rings"><span>Wi-Fi</span></div><div class="frequency" id="frequency">2.4<span>GHz</span></div></div>
+        <div class="wifi-copy"><span class="tag" id="wifiTag">MAYOR COBERTURA</span><h3 id="wifiTitle">Alcance y penetración</h3><p id="wifiDescription">La banda de 2.4 GHz tiene mayor alcance y atraviesa mejor paredes y obstáculos. Es útil cuando los dispositivos están lejos del router.</p><div class="feature-list" id="wifiFeatures"><span>✓ Mayor cobertura</span><span>✓ Mejor penetración de paredes</span><span>✓ Compatible con muchos dispositivos</span><span>! Puede sufrir más interferencias</span></div></div>
+      </div>
+      <div class="comparison-grid"><div class="compare-card"><span class="compare-label">2.4 GHz</span><h3>Alcance primero</h3><p>Recomendable para habitaciones alejadas y tareas cotidianas que no necesitan tanta velocidad.</p></div><div class="compare-card"><span class="compare-label purple-label">5 GHz</span><h3>Velocidad primero</h3><p>Ideal para streaming HD/4K, videollamadas, descargas y juegos cuando hay buena cobertura.</p></div></div>
+      <p class="note">Conclusión del grupo: un router de doble banda permite aprovechar ambas frecuencias según la distancia y las necesidades de cada dispositivo.</p>
+    </section>
+
+    <section class="section content-section" id="tipos">
+      <div class="section-heading"><span class="section-index">06 / CLASIFICACIÓN</span><h2>TIPOS DE <span class="gradient-text">RED</span></h2><p>Explora las redes según el alcance geográfico que pueden cubrir.</p></div>
+      <div class="network-types">
+        <button class="network-type active" data-type="pan"><b>PAN</b><span>Personal Area Network</span><small>Alrededor de una persona</small></button>
+        <button class="network-type" data-type="lan"><b>LAN</b><span>Local Area Network</span><small>Casa, oficina o aula</small></button>
+        <button class="network-type" data-type="wlan"><b>WLAN</b><span>Wireless LAN</span><small>LAN inalámbrica / Wi-Fi</small></button>
+        <button class="network-type" data-type="man"><b>MAN</b><span>Metropolitan Area Network</span><small>Ciudad o campus</small></button>
+        <button class="network-type" data-type="wan"><b>WAN</b><span>Wide Area Network</span><small>Países o continentes</small></button>
+      </div>
+      <div class="panel type-detail"><div class="type-symbol" id="typeSymbol">⌁</div><div><span class="tag">NETWORK SCOPE</span><h3 id="typeTitle">PAN — Red de Área Personal</h3><p id="typeDescription">Conecta dispositivos muy cercanos alrededor de una persona, por ejemplo un celular con audífonos Bluetooth o un reloj inteligente.</p></div><div class="type-range"><span>ALCANCE</span><b id="typeRange">Pocos metros</b></div></div>
+    </section>
+
+    <section class="section content-section" id="seguridad">
+      <div class="section-heading"><span class="section-index">07 / PROTECCIÓN</span><h2>SEGURIDAD <span class="gradient-text">WI-FI</span></h2><p>Buenas prácticas propuestas para mantener protegida la red doméstica.</p></div>
+      <div class="security-layout">
+        <div class="security-list">
+          <div class="security-item"><span>01</span><div><h3>Contraseña segura</h3><p>Utilizar una clave robusta y cambiarla periódicamente.</p></div><b>✓</b></div>
+          <div class="security-item"><span>02</span><div><h3>Credenciales del router</h3><p>Cambiar el usuario y la contraseña predeterminados.</p></div><b>✓</b></div>
+          <div class="security-item"><span>03</span><div><h3>Firmware actualizado</h3><p>Mantener el router actualizado para corregir vulnerabilidades.</p></div><b>✓</b></div>
+          <div class="security-item"><span>04</span><div><h3>Revisar dispositivos</h3><p>Identificar equipos desconocidos conectados a la red.</p></div><b>✓</b></div>
+          <div class="security-item"><span>05</span><div><h3>Desactivar WPS</h3><p>Deshabilitar esta función si no es necesaria.</p></div><b>✓</b></div>
+          <div class="security-item"><span>06</span><div><h3>Red para invitados</h3><p>Separar el acceso de visitantes de la red principal.</p></div><b>✓</b></div>
+        </div>
+        <div class="panel shield-panel"><div class="shield">⬡<span>✓</span></div><span class="tag tag-green">SECURITY CHECKLIST</span><h3>Protege tu conexión</h3><p>Marca las medidas que ya has implementado para revisar el nivel de protección de tu red.</p><div class="progress-track"><div id="securityProgress"></div></div><strong id="securityCount">0 / 6 medidas aplicadas</strong><div class="security-checks"><label><input type="checkbox"> Contraseña Wi-Fi segura</label><label><input type="checkbox"> Credenciales cambiadas</label><label><input type="checkbox"> Firmware actualizado</label><label><input type="checkbox"> Dispositivos revisados</label><label><input type="checkbox"> WPS desactivado</label><label><input type="checkbox"> Red de invitados</label></div></div>
+      </div>
+    </section>
+    <section class="section content-section" id="gestion-dispositivos">
+      <div class="section-heading">
+        <span class="section-index">08 / GESTIÓN CRUD</span>
+        <h2>GESTIÓN DE <span class="gradient-text">DISPOSITIVOS</span></h2>
+        <p>Registra, selecciona, modifica o elimina dispositivos de la red doméstica en memoria.</p>
+      </div>
+
+      <div class="panel table-panel">
+        <div class="table-title">
+          <div>
+            <span class="tag">SISTEMA INTERACTIVO</span>
+            <h3>Formulario de Registro de Dispositivo</h3>
+          </div>
+          <span class="table-count" id="crudTotal">TOTAL REGISTRADOS: 0</span>
+        </div>
+
+        <p class="note" id="crudAlert" role="status">Listo para registrar o seleccionar un dispositivo.</p>
+
+        <div class="two-column" style="margin-top: 16px; gap: 20px;">
+          <form id="deviceForm" class="panel" style="padding: 16px;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px;">
+              <label style="display: flex; flex-direction: column; gap: 6px;">
+                <span>ID (Automático)</span>
+                <input type="text" id="devId" readonly style="padding: 8px; border-radius: 8px;">
+              </label>
+
+              <label style="display: flex; flex-direction: column; gap: 6px;">
+                <span>Categoría *</span>
+                <select id="devCategory" style="padding: 8px; border-radius: 8px;">
+                  <option value="Computadora">Computadora</option>
+                  <option value="Celular">Celular</option>
+                  <option value="Smart TV / Tablet">Smart TV / Tablet</option>
+                  <option value="Impresora">Impresora</option>
+                  <option value="Router / AP">Router / AP</option>
+                </select>
+              </label>
+
+              <label style="display: flex; flex-direction: column; gap: 6px; grid-column: 1 / -1;">
+                <span>Nombre del dispositivo *</span>
+                <input type="text" id="devName" placeholder="Ej. Computadora 1, Smart TV Sala, Celular..." required style="padding: 8px; border-radius: 8px;">
+              </label>
+
+              <label style="display: flex; flex-direction: column; gap: 6px;">
+                <span>Dirección IP *</span>
+                <input type="text" id="devIp" placeholder="Ej. 192.168.1.10 o DHCP" required style="padding: 8px; border-radius: 8px;">
+              </label>
+
+              <label style="display: flex; flex-direction: column; gap: 6px;">
+                <span>Tipo de conexión *</span>
+                <select id="devConnection" style="padding: 8px; border-radius: 8px;">
+                  <option value="Ethernet">Ethernet</option>
+                  <option value="Wi-Fi">Wi-Fi</option>
+                  <option value="Ethernet + Wi-Fi">Ethernet + Wi-Fi</option>
+                </select>
+              </label>
+
+              <label style="display: flex; flex-direction: column; gap: 6px;">
+                <span>Estado *</span>
+                <select id="devStatus" style="padding: 8px; border-radius: 8px;">
+                  <option value="Activo">Activo</option>
+                  <option value="Inactivo">Inactivo</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="hero-actions" style="margin-top: 16px; flex-wrap: wrap; gap: 8px;">
+              <button type="submit" class="btn btn-primary" id="btnAdd">Agregar</button>
+              <button type="button" class="btn btn-ghost" id="btnUpdate" disabled>Modificar</button>
+              <button type="button" class="btn btn-ghost" id="btnDelete" disabled>Eliminar</button>
+              <button type="button" class="btn btn-ghost" id="btnClear">Limpiar</button>
+            </div>
+          </form>
+
+          <aside class="panel" style="padding: 16px; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;">
+            <span class="tag">VISTA PREVIA DEL EQUIPO</span>
+            <img id="previewImg" src="img/pc.png" alt="Vista previa de Computadora" style="width: 110px; height: 110px; object-fit: contain; border-radius: 10px;">
+            <strong id="previewLabel">COMPUTADORA</strong>
+            <small id="previewCategoryText">Categoría seleccionada: Computadora</small>
+            <span class="note" id="selectedBadge">Ningún registro seleccionado</span>
+          </aside>
+        </div>
+
+        <div class="table-wrap" style="margin-top: 20px;">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>IMAGEN</th>
+                <th>NOMBRE</th>
+                <th>CATEGORÍA</th>
+                <th>DIRECCIÓN IP</th>
+                <th>CONEXIÓN</th>
+                <th>ESTADO</th>
+                <th>ACCIONES</th>
+              </tr>
+            </thead>
+            <tbody id="crudTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section content-section" id="evaluacion">
+      <div class="section-heading"><span class="section-index">08 / APRENDIZAJE</span><h2>PON A PRUEBA TUS <span class="gradient-text">CONOCIMIENTOS</span></h2><p>Responde estas preguntas basadas en el contenido del proyecto.</p></div>
+      <div class="panel quiz-panel"><div class="quiz-top"><span class="tag">QUICK QUIZ</span><span id="quizProgress">PREGUNTA 1 / 5</span></div><div class="quiz-progress"><div id="quizBar"></div></div><h3 id="quizQuestion">¿Qué topología se propone para la red doméstica?</h3><div class="quiz-options" id="quizOptions"></div><div class="quiz-bottom"><span id="quizFeedback">Selecciona una respuesta para continuar.</span><button class="btn btn-primary" id="nextQuestion" disabled>SIGUIENTE →</button></div></div>
+    </section>
+
+    <section class="section closing-section">
+      <span class="eyebrow">GRUPO 1 · PROYECTO INTEGRADOR I</span><h2>TODO CONECTADO.<br><span class="gradient-text">TODO BAJO CONTROL.</span></h2><p>Una red doméstica bien diseñada mejora la comunicación, facilita el acceso a Internet y permite administrar los dispositivos de forma organizada y segura.</p><a class="btn btn-primary" href="#inicio">VOLVER AL INICIO ↑</a>
+    </section>
+  </main>
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">G1</span><span>Grupo</span>1</span></a></a><span>PROYECTO INTEGRADOR I</span><span>DISEÑADO PARA APRENDER EN RED.</span></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
